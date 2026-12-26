@@ -1,0 +1,16 @@
+vehicle_id,route_id,route_type,capacity_tons,fuel_capacity_gal,status
+WP-101,RT-001,Residential,14.2,70,Active
+WP-102,RT-002,Commercial,11.5,62,Active
+WP-103,RT-003,Recycling,14.9,58,Active
+WP-104,RT-004,Residential,13.6,74,Active
+WP-105,RT-005,Commercial,8.8,86,Active
+WP-106,RT-006,Recycling,15.8,57,Active
+WP-107,RT-007,Residential,14.1,85,Active
+WP-108,RT-008,Commercial,14.3,83,Active
+WP-109,RT-009,Recycling,9.0,64,Active
+WP-110,RT-010,Residential,11.6,77,Active
+WP-111,RT-011,Commercial,11.0,60,Active
+WP-112,RT-012,Recycling,15.4,81,Active
+WP-113,RT-013,Residential,13.2,79,Offline
+WP-114,RT-014,Commercial,14.6,67,Offline
+WP-115,RT-015,Recycling,11.5,57,Offline

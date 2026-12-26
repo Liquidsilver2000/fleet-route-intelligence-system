@@ -1,0 +1,61 @@
+vehicle_id,event_time,event_type,severity
+WP-103,2025-12-01 00:00:00,Rapid acceleration,Low
+WP-102,2025-12-01 12:00:00,Seatbelt,Low
+WP-102,2025-12-02 00:00:00,Rapid acceleration,High
+WP-106,2025-12-02 12:00:00,Seatbelt,Low
+WP-107,2025-12-03 00:00:00,Harsh braking,Low
+WP-110,2025-12-03 12:00:00,Speeding,High
+WP-103,2025-12-04 00:00:00,Speeding,Low
+WP-115,2025-12-04 12:00:00,Speeding,Low
+WP-103,2025-12-05 00:00:00,Rapid acceleration,Low
+WP-104,2025-12-05 12:00:00,Speeding,Low
+WP-115,2025-12-06 00:00:00,Rapid acceleration,Low
+WP-106,2025-12-06 12:00:00,Speeding,Medium
+WP-109,2025-12-07 00:00:00,Seatbelt,Low
+WP-107,2025-12-07 12:00:00,Speeding,Medium
+WP-104,2025-12-08 00:00:00,Speeding,Medium
+WP-108,2025-12-08 12:00:00,Seatbelt,Medium
+WP-112,2025-12-09 00:00:00,Harsh braking,Low
+WP-101,2025-12-09 12:00:00,Speeding,Medium
+WP-114,2025-12-10 00:00:00,Speeding,Low
+WP-103,2025-12-10 12:00:00,Speeding,Medium
+WP-114,2025-12-11 00:00:00,Harsh braking,Low
+WP-115,2025-12-11 12:00:00,Seatbelt,Medium
+WP-114,2025-12-12 00:00:00,Harsh braking,Low
+WP-110,2025-12-12 12:00:00,Rapid acceleration,Medium
+WP-114,2025-12-13 00:00:00,Speeding,Low
+WP-113,2025-12-13 12:00:00,Rapid acceleration,Low
+WP-110,2025-12-14 00:00:00,Harsh braking,Medium
+WP-114,2025-12-14 12:00:00,Speeding,Low
+WP-106,2025-12-15 00:00:00,Rapid acceleration,Medium
+WP-113,2025-12-15 12:00:00,Seatbelt,Medium
+WP-114,2025-12-16 00:00:00,Seatbelt,Medium
+WP-110,2025-12-16 12:00:00,Rapid acceleration,Medium
+WP-102,2025-12-17 00:00:00,Speeding,Medium
+WP-104,2025-12-17 12:00:00,Harsh braking,High
+WP-103,2025-12-18 00:00:00,Seatbelt,Low
+WP-108,2025-12-18 12:00:00,Harsh braking,Low
+WP-107,2025-12-19 00:00:00,Seatbelt,Medium
+WP-113,2025-12-19 12:00:00,Seatbelt,Low
+WP-105,2025-12-20 00:00:00,Rapid acceleration,Low
+WP-103,2025-12-20 12:00:00,Seatbelt,Low
+WP-110,2025-12-21 00:00:00,Speeding,Low
+WP-103,2025-12-21 12:00:00,Speeding,Low
+WP-114,2025-12-22 00:00:00,Rapid acceleration,Medium
+WP-102,2025-12-22 12:00:00,Harsh braking,Medium
+WP-108,2025-12-23 00:00:00,Speeding,Medium
+WP-115,2025-12-23 12:00:00,Harsh braking,Low
+WP-109,2025-12-24 00:00:00,Rapid acceleration,Medium
+WP-113,2025-12-24 12:00:00,Harsh braking,Medium
+WP-107,2025-12-25 00:00:00,Harsh braking,Low
+WP-112,2025-12-25 12:00:00,Harsh braking,Low
+WP-111,2025-12-26 00:00:00,Harsh braking,Low
+WP-108,2025-12-26 12:00:00,Seatbelt,High
+WP-102,2025-12-27 00:00:00,Seatbelt,Low
+WP-115,2025-12-27 12:00:00,Seatbelt,Low
+WP-101,2025-12-28 00:00:00,Harsh braking,Low
+WP-106,2025-12-28 12:00:00,Seatbelt,Low
+WP-110,2025-12-29 00:00:00,Speeding,Low
+WP-112,2025-12-29 12:00:00,Seatbelt,Medium
+WP-109,2025-12-30 00:00:00,Seatbelt,Low
+WP-107,2025-12-30 12:00:00,Rapid acceleration,Medium

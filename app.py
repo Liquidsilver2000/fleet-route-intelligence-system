@@ -85,7 +85,18 @@ with map_tab:
         )
     fig.update_xaxes(title="Longitude (illustrative local network)")
     fig.update_yaxes(title="Latitude", scaleanchor="x", scaleratio=1)
-    st.plotly_chart(plotly_style(fig), use_container_width=True)
+    fig = plotly_style(fig)
+    fig.update_layout(
+        legend={
+            "orientation": "h",
+            "x": 0,
+            "xanchor": "left",
+            "y": 1.12,
+            "yanchor": "bottom",
+        },
+        margin={"l": 45, "r": 25, "t": 105, "b": 55},
+    )
+    st.plotly_chart(fig, use_container_width=True)
     row = latest[latest.vehicle_id.eq(selected_vehicle)]
     if len(row):
         r = row.iloc[0]
